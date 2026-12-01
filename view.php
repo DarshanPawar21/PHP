@@ -112,6 +112,7 @@ $fech = mysqli_query($con, $que) or die("query failed !");
             </tr>
         </table>
     </form>
+    
 </body>
 
 </html>
