@@ -956,6 +956,27 @@ tbody tr:hover {
     box-shadow: 0 0 0 3px rgba(47, 98, 245, 0.09);
 }
 
+.search-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 42px;
+    margin-left: 8px;
+    padding: 0 16px;
+    color: #fff;
+    background: var(--blue);
+    border: 0;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 160ms ease;
+}
+
+.search-btn:hover {
+    background: #3158d8;
+}
+
 .row-actions {
     display: flex;
     gap: 8px;
